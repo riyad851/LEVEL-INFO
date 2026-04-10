@@ -83,7 +83,7 @@ def calculate_level_progress(current_exp, current_level):
 def fetch_player_info(uid):
     """Fetch player info from external API"""
     try:
-        api_url = f"https://danger-info-alpha.vercel.app/accinfo?uid={uid}&key=DANGERxINFO"
+        api_url = f"https://riyad-info-api-ob-52-g6v1.vercel.app/player-info?uid={uid}&region=bd"
         response = requests.get(api_url, timeout=20)
         
         if response.status_code != 200:
